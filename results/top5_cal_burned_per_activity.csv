@@ -1,0 +1,51 @@
+activity_type,calories_burned,calories_burned_rank,age,next_participant_age
+Basketball,60.1,1,39,Younger than next participant
+Basketball,59.7,2,45,Older than next participant
+Basketball,58.2,3,29,Younger than next participant
+Basketball,57.1,4,30,Younger than next participant
+Basketball,56.5,5,39,N/A
+Cycling,72.5,1,64,Older than next participant
+Cycling,71.0,2,45,Younger than next participant
+Cycling,68.8,3,64,Same age
+Cycling,65.1,4,64,Older than next participant
+Cycling,64.1,5,45,N/A
+Dancing,43.1,1,64,Older than next participant
+Dancing,40.4,2,37,Same age
+Dancing,40.3,3,37,Younger than next participant
+Dancing,39.7,4,54,Older than next participant
+Dancing,39.6,5,33,N/A
+HIIT,92.0,1,45,Older than next participant
+HIIT,89.9,2,29,Younger than next participant
+HIIT,87.8,3,46,Younger than next participant
+HIIT,86.8,4,48,Older than next participant
+HIIT,84.7,5,45,N/A
+Running,84.0,1,64,Older than next participant
+Running,71.5,2,29,Younger than next participant
+Running,71.3,3,64,Same age
+Running,71.0,4,64,Same age
+Running,70.9,5,64,N/A
+Swimming,53.2,1,64,Older than next participant
+Swimming,52.6,2,51,Younger than next participant
+Swimming,51.9,3,61,Older than next participant
+Swimming,51.8,4,51,Older than next participant
+Swimming,50.9,5,48,N/A
+Tennis,53.9,1,46,Same age
+Tennis,52.2,2,46,Older than next participant
+Tennis,51.6,3,37,Younger than next participant
+Tennis,51.0,4,50,Older than next participant
+Tennis,50.4,5,29,N/A
+Walking,28.9,1,45,Same age
+Walking,28.8,2,45,Younger than next participant
+Walking,28.0,3,52,Older than next participant
+Walking,27.5,4,46,Same age
+Walking,27.0,5,46,N/A
+Weight Training,50.4,1,45,Older than next participant
+Weight Training,46.5,2,37,Same age
+Weight Training,43.5,3,37,Younger than next participant
+Weight Training,43.4,4,60,Older than next participant
+Weight Training,42.9,5,46,N/A
+Yoga,22.2,1,64,Older than next participant
+Yoga,22.1,2,23,Older than next participant
+Yoga,21.6,3,20,Younger than next participant
+Yoga,21.5,4,47,Older than next participant
+Yoga,20.9,5,37,N/A
